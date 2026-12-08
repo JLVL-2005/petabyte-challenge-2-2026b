@@ -13,7 +13,7 @@ return [
         'autor' => 'José Luis Vidrio Lizaola',
         'usuario_github' => 'JLVL-2005',
         'identificador' => 'CRUD2-2026B-JLVL-2005',
-        'repositorio' => 'https://github.com/JLVL-2005/petabyte-crud2-2026b',
+        'repositorio' => 'https://github.com/JLVL-2005/petabyte-challenge-2-2026b',
         'materia' => 'Base de Datos',
         'profesor' => 'Sergio Franco Casillas',
         'zona_horaria' => 'America/Mexico_City',

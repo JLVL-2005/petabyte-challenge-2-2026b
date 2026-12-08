@@ -10,7 +10,7 @@ Petabyte es una tienda de tecnología construida como proyecto académico para l
 **Profesor:** Sergio Franco Casillas
 **Versión:** 2.0
 **Identificador:** CRUD2-2026B-JLVL-2005
-**Repositorio:** https://github.com/JLVL-2005/petabyte-crud2-2026b
+**Repositorio:** https://github.com/JLVL-2005/petabyte-challenge-2-2026b
 
 ## Descripción
 

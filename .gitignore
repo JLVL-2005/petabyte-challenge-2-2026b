@@ -1,0 +1,20 @@
+# Configuracion local y credenciales
+config/config.local.php
+database/crear_usuario.sql
+.env
+
+# Registros del servidor
+logs/*
+!logs/.gitkeep
+
+# Archivos del sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Paquetes comprimidos y temporales
+*.zip
+*.rar
+*.7z
+*.tmp
+*.bak

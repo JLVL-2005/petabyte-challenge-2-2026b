@@ -1,0 +1,74 @@
+﻿[
+    {
+        "tema":  "monitor",
+        "titulo":  "Computer monitor",
+        "archivo":  "wiki-monitor.jpg",
+        "origen":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/MonitorLCDlcd.svg/960px-MonitorLCDlcd.svg.png?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+        "archivoCommons":  "MonitorLCDlcd.svg",
+        "bytes":  50377
+    },
+    {
+        "tema":  "teclado",
+        "titulo":  "Computer keyboard",
+        "archivo":  "wiki-teclado.jpg",
+        "origen":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Typing_example.ogv/330px-Typing_example.ogv.jpg",
+        "archivoCommons":  "Typing_example.ogv",
+        "bytes":  21788
+    },
+    {
+        "tema":  "raton",
+        "titulo":  "Computer mouse",
+        "archivo":  "wiki-raton.jpg",
+        "origen":  "https://upload.wikimedia.org/wikipedia/commons/2/22/3-Tasten-Maus_Microsoft.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+        "archivoCommons":  "3-Tasten-Maus_Microsoft.jpg",
+        "bytes":  361303
+    },
+    {
+        "tema":  "audifonos",
+        "titulo":  "Headphones",
+        "archivo":  "wiki-audifonos.jpg",
+        "origen":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg/960px-S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+        "archivoCommons":  "Słuchawki_referencyjne_K-701_firmy_AKG.jpg",
+        "bytes":  124276
+    },
+    {
+        "tema":  "bocina",
+        "titulo":  "Loudspeaker",
+        "archivo":  "wiki-bocina.jpg",
+        "origen":  "https://upload.wikimedia.org/wikipedia/commons/0/0e/Electrodynamic-loudspeaker.png?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+        "archivoCommons":  "Electrodynamic-loudspeaker.png",
+        "bytes":  149749
+    },
+    {
+        "tema":  "microfono",
+        "titulo":  "Microphone",
+        "archivo":  "wiki-microfono.jpg",
+        "origen":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Shure_mikrofon_55S.jpg/960px-Shure_mikrofon_55S.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+        "archivoCommons":  "Shure_mikrofon_55S.jpg",
+        "bytes":  232456
+    },
+    {
+        "tema":  "webcam",
+        "titulo":  "Webcam",
+        "archivo":  "wiki-webcam.jpg",
+        "origen":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Logicool_StreamCam_%28cropped%29.jpg/960px-Logicool_StreamCam_%28cropped%29.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+        "archivoCommons":  "Logicool_StreamCam_(cropped).jpg",
+        "bytes":  213565
+    },
+    {
+        "tema":  "escaner",
+        "titulo":  "Image scanner",
+        "archivo":  "wiki-escaner.jpg",
+        "origen":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Epson_V850_scanner_open_20230920.jpg/960px-Epson_V850_scanner_open_20230920.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+        "archivoCommons":  "Epson_V850_scanner_open_20230920.jpg",
+        "bytes":  59744
+    },
+    {
+        "tema":  "disco-duro",
+        "titulo":  "Hard disk drive",
+        "archivo":  "wiki-disco-duro.jpg",
+        "origen":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/ST3320620AS.jpg/960px-ST3320620AS.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+        "archivoCommons":  "ST3320620AS.jpg",
+        "bytes":  357093
+    }
+]

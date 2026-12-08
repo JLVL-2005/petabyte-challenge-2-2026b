@@ -1,0 +1,29 @@
+﻿SKU;Nombre;Categoría;Proveedor;Marca;Modelo;Precio;Existencias;Estado;Garantía;"Fecha de alta"
+PET-LAP-002;"MacBook Pro 14 pulgadas M3 Pro";Laptops;"Tecnología Occidente";Apple;MBP14M3P;42999.00;6;Nuevo;12;04/07/2026
+PET-LAP-001;"MacBook Air 13 pulgadas M3";Laptops;"Distribuidora Altos del Norte";Apple;MBA13M3;24999.00;12;Nuevo;12;02/07/2026
+PET-IAP-001;"iPhone 15 Pro 256 GB";"Teléfonos Apple";"Enlace Tecnologico Nacional";Apple;A3102;22999.00;15;Nuevo;12;10/07/2026
+PET-REL-005;"Apple Watch Ultra 2";"Relojes inteligentes";"Comercializadora Bajío";Apple;MREG3LZ;18999.00;3;Reacondicionado;12;14/09/2026
+PET-IAP-002;"iPhone 15 128 GB";"Teléfonos Apple";"Importadora Delta";Apple;A3090;17999.00;22;Nuevo;12;11/07/2026
+PET-IAP-003;"iPhone 14 128 GB";"Teléfonos Apple";"Mayoreo Electrónico Azteca";Apple;A2882;14999.00;18;Nuevo;12;13/07/2026
+PET-DIA-001;"AirPods Max";"Audífonos de diadema";"Red Comercial Tecnológica";Apple;MGYH3LZ;13999.00;5;Nuevo;12;09/08/2026
+PET-TAB-001;"iPad Mini 6 64 GB";Tabletas;"Almacenes Técnicos del Valle";Apple;MK7P3LZ;12999.00;10;Nuevo;12;25/07/2026
+PET-IAP-004;"iPhone 13 128 GB";"Teléfonos Apple";"Soluciones Integrales Nova";Apple;A2633;11999.00;30;Reacondicionado;12;14/07/2026
+PET-TAB-002;"iPad 10a generacion 64 GB";Tabletas;"Grupo Meridiano Electrónico";Apple;MPQ03LZ;9999.00;16;Nuevo;12;27/07/2026
+PET-REL-001;"Apple Watch Series 9 41 mm";"Relojes inteligentes";"Distribuidora Altos del Norte";Apple;MR9A3LZ;9999.00;12;Nuevo;12;08/09/2026
+PET-IAP-005;"iPhone SE 64 GB";"Teléfonos Apple";"Distribuidora Peninsular";Apple;A2782;8999.00;8;Nuevo;12;16/07/2026
+PET-BOC-004;"HomePod 2a generacion";"Bocinas inteligentes";"Distribuidora Central de Hardware";Apple;MQJ83LZ;6999.00;7;Nuevo;12;21/08/2026
+PET-AUD-001;"AirPods Pro 2 USB C";"Audífonos inalámbricos";"Comercial NovaTech";Apple;MTJV3LZ;6499.00;20;Nuevo;12;01/08/2026
+PET-REL-002;"Apple Watch SE 40 mm";"Relojes inteligentes";"Tecnología Occidente";Apple;MRE03LZ;6499.00;20;Nuevo;12;10/09/2026
+PET-AUD-002;"AirPods 3";"Audífonos inalámbricos";"Mayorista de Cómputo Gamma";Apple;MPNY3LZ;4299.00;25;Nuevo;12;03/08/2026
+PET-ACC-005;"AirPods 2";"Accesorios Apple";"Distribuidora Peninsular";Apple;MV7N2LZ;3299.00;12;Nuevo;12;28/11/2026
+PET-CAR-002;"MagSafe Battery Pack";"Cargadores y cables";"Importadora Delta";Apple;MJWY3LZ;2999.00;8;Nuevo;12;17/09/2026
+PET-ACC-001;"MagSafe Battery Pack";"Accesorios Apple";"Enlace Tecnologico Nacional";Apple;MJWY3LZ;2999.00;8;Nuevo;12;22/11/2026
+PET-BOC-002;"HomePod mini";"Bocinas inteligentes";"Comercializadora de Equipos Vertex";Apple;MY5G2LZ;2499.00;18;Nuevo;12;18/08/2026
+PET-HOG-002;"HomePod mini blanco";"Hogar inteligente";"Tecnología Occidente";Apple;MY5G2LZB;2499.00;15;Nuevo;12;16/11/2026
+PET-CAR-005;"AirPower Wireless Charger";"Cargadores y cables";"Distribuidora Peninsular";Apple;APW1;1999.00;5;Reacondicionado;12;22/09/2026
+PET-FUN-001;"Funda silicona MagSafe iPhone 15";"Fundas y protectores";"Red de Proveedores Centro";Apple;MT203LZ;1199.00;30;Nuevo;12;23/09/2026
+PET-ACC-003;"Correa deportiva Apple Watch";"Accesorios Apple";"Mayoreo Electrónico Azteca";Apple;MTP03AM;1199.00;20;Nuevo;12;25/11/2026
+PET-ACC-004;"Funda MagSafe iPhone 15";"Accesorios Apple";"Soluciones Integrales Nova";Apple;MT203LZ;1199.00;25;Nuevo;12;26/11/2026
+PET-CAR-001;"Cargador USB C 30 W";"Cargadores y cables";"Enlace Tecnologico Nacional";Apple;MHJA3LZ;899.00;40;Nuevo;12;15/09/2026
+PET-ACC-002;"Cargador Apple 20 W";"Accesorios Apple";"Importadora Delta";Apple;MHJA3LZ;699.00;35;Nuevo;12;24/11/2026
+PET-CAR-004;"Cable USB C a Lightning 2 m";"Cargadores y cables";"Soluciones Integrales Nova";Apple;MQGH2LZ;599.00;60;Nuevo;12;20/09/2026

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Petabyte, evidencias del Reto CRUD 2.0</title>
+<style>
+    @page {
+        size: A4;
+        margin: 16mm 15mm 18mm;
+    }
+    * {
+        box-sizing: border-box;
+    }
+    body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: #1d1a16;
+        font-size: 11pt;
+        line-height: 1.5;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    h1, h2, h3 {
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight: 500;
+        line-height: 1.2;
+        margin: 0 0 10px;
+    }
+    h1 {
+        font-size: 28pt;
+    }
+    h2 {
+        font-size: 19pt;
+        border-bottom: 1px solid #1d1a16;
+        padding-bottom: 7px;
+        margin-top: 0;
+    }
+    h3 {
+        font-size: 14pt;
+        margin-top: 20px;
+    }
+    p {
+        margin: 0 0 10px;
+    }
+    ul, ol {
+        margin: 0 0 12px;
+        padding-left: 22px;
+    }
+    li {
+        margin-bottom: 5px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 8.4pt;
+        margin: 8px 0 16px;
+    }
+    th, td {
+        border: 1px solid #8c8273;
+        padding: 5px 6px;
+        vertical-align: top;
+        text-align: left;
+    }
+    th {
+        background: #ece5d7;
+    }
+    .portada {
+        height: 255mm;
+        background: #171512;
+        color: #f4edde;
+        padding: 34mm 22mm;
+        page-break-after: always;
+        position: relative;
+    }
+    .portada .marca {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 48pt;
+        margin-bottom: 2mm;
+    }
+    .portada .lema {
+        letter-spacing: 0.22em;
+        font-size: 9pt;
+        color: #c9bfa9;
+        text-transform: uppercase;
+        margin-bottom: 38mm;
+    }
+    .portada h1 {
+        font-size: 34pt;
+        color: #f4edde;
+        max-width: 130mm;
+    }
+    .portada .subtitulo {
+        font-size: 13pt;
+        color: #d8cebb;
+        max-width: 120mm;
+        margin-top: 8mm;
+    }
+    .portada .datos {
+        position: absolute;
+        left: 22mm;
+        right: 22mm;
+        bottom: 28mm;
+        border-top: 1px solid #8f846f;
+        padding-top: 6mm;
+        font-size: 10pt;
+        color: #ded4c0;
+        line-height: 1.8;
+    }
+    .seccion {
+        page-break-after: always;
+    }
+    .captura {
+        page-break-after: always;
+        text-align: center;
+    }
+    .captura img {
+        display: block;
+        max-width: 100%;
+        max-height: 218mm;
+        margin: 0 auto 10px;
+        border: 1px solid #bdb2a0;
+    }
+    .captura .pie {
+        font-size: 9.5pt;
+        color: #5d5549;
+        text-align: left;
+        border-top: 1px solid #cfc5b4;
+        padding-top: 6px;
+    }
+    .captura .pie strong {
+        color: #1d1a16;
+    }
+    .nota {
+        background: #f1eadc;
+        border-left: 4px solid #171512;
+        padding: 10px 12px;
+        margin: 12px 0;
+        font-size: 10pt;
+    }
+    .codigo {
+        font-family: Consolas, "Courier New", monospace;
+        font-size: 8.2pt;
+        background: #f4efe5;
+        border: 1px solid #cfc5b4;
+        padding: 10px;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+    }
+    .dos-columnas {
+        column-count: 2;
+        column-gap: 10mm;
+    }
+    .evitar {
+        page-break-inside: avoid;
+    }
+    .declaracion {
+        border: 1px solid #171512;
+        padding: 14px;
+        margin-top: 18px;
+        font-size: 10pt;
+    }
+    .firma {
+        margin-top: 18mm;
+        border-top: 1px solid #1d1a16;
+        padding-top: 5px;
+        width: 80mm;
+        font-size: 10pt;
+    }
+</style>
+</head>
+<body>
+
+<section class="portada">
+    <div class="marca">Petabyte</div>
+    <div class="lema">Tecnología con criterio</div>
+    <h1>Evidencias del Reto CRUD 2.0</h1>
+    <p class="subtitulo">Tienda de tecnología con PHP, MySQL, Bootstrap 5, autenticación, roles, reportes SQL, idiomas y tres paletas visuales.</p>
+    <div class="datos">
+        José Luis Vidrio Lizaola<br>
+        Ingeniería en Computación, Centro Universitario de los Altos, Universidad de Guadalajara<br>
+        Quinto semestre, Base de Datos, profesor Sergio Franco Casillas<br>
+        Versión 2.0, identificador CRUD2-2026B-JLVL-2005, año 2026
+    </div>
+</section>
+
+<section class="seccion">
+    <h2>1. Prompt maestro</h2>
+    <p>Este es el prompt con el que inicié el proyecto. Lo escribí en primera persona y lo dividí por etapas para revisar cada entrega antes de continuar.</p>
+    <div class="codigo">Quiero desarrollar un proyecto académico llamado Petabyte para la materia de Base de Datos. Soy José Luis Vidrio Lizaola, estudio Ingeniería en Computación en el Centro Universitario de los Altos de la Universidad de Guadalajara, curso el quinto semestre y mi profesor es Sergio Franco Casillas. El proyecto debe demostrar un CRUD completo, un modelo relacional en tercera forma normal, autenticación, roles, reportes SQL, internacionalización y un diseño cuidado.
+
+La tienda es de tecnología. Debe tener tres entidades relacionadas: productos, categorías y proveedores. La tabla de usuarios se administra aparte para el acceso al panel. Necesito 100 productos, 50 proveedores y 25 categorías, con llaves primarias, llaves foráneas, restricciones de integridad y datos de ejemplo coherentes. Las imágenes de los productos deben obtenerse de internet y guardarse o referenciarse de forma segura.
+
+El sistema debe incluir inicio de sesión con usuario o correo y contraseña cifrada, sesiones seguras, dos roles, permisos validados en el servidor, CRUD completo de productos, categorías y proveedores, búsqueda, filtros, orden, paginación de 10, 25 o 50, contador, detalle, CSV, limpiar filtros, confirmación y notificaciones. También necesita un panel con tres indicadores, dos gráficas, filtro dinámico, cinco recientes y accesos directos. Los reportes deben usar INNER JOIN, LEFT JOIN, WHERE, ORDER BY, GROUP BY, HAVING, COUNT, SUM, AVG, MIN, MAX y un JOIN de tres entidades, mostrando el SQL.
+
+La página Acerca de debe ser tipo blog, con fotografía modificable, datos académicos, presentación de 60 a 100 palabras, intereses, pasatiempos, aspiraciones, materia, conocimientos, importancia y una reflexión de 150 a 250 palabras en primera persona. La interfaz debe tener logo, barra superior, menú lateral desplegable, usuario identificado, idioma español e inglés, tres paletas, pie con nombre, versión y año, botón de retorno en todas las ventanas y ninguna función repetida.
+
+Reglas de diseño: inspiración en likely.com, solo beige y negro, esquinas rectas, sin sombras, tipografía editorial, nada de emojis, líneas decorativas, guiones largos ni guiones bajos en las redacciones, nada de diagramas en el README, imágenes coherentes y diseño adaptable.
+
+Reglas de trabajo: propón la estructura antes de escribir código, explica las decisiones y los riesgos, no inventes datos, muestra los errores, prueba cada etapa, no publiques credenciales y al final revisa el proyecto completo, genera las capturas, el PDF, el ZIP y publica el repositorio con el profesor invitado.</div>
+    <p>El prompt completo está en <strong>prompts/PROMPT_MAESTRO.md</strong>. Las interacciones detalladas están en <strong>prompts/INTERACCIONES_IA.md</strong>.</p>
+</section>
+
+<section class="seccion">
+    <h2>2. Interacciones con inteligencia artificial</h2>
+    <p>Usé OpenCode como agente de desarrollo y el modelo DeepSeek V4.1 Flash Free. Cada propuesta se revisó, se probó y se corrigió.</p>
+    <table>
+        <thead>
+            <tr><th>Número</th><th>Objetivo</th><th>Prompt</th><th>Resultado y revisión</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td>Estructura</td><td>Propón una estructura PHP con docroot en public y configuración fuera del docroot.</td><td>Separé public, app, config, database, lang, logs, docs y prompts. Comprobé que Apache solo expusiera public.</td></tr>
+            <tr><td>2</td><td>Modelo</td><td>Diseña un modelo en tercera forma normal para productos, categorías y proveedores.</td><td>Revisé llaves, relaciones y restricciones. Moví los datos repetidos a sus catálogos.</td></tr>
+            <tr><td>3</td><td>Datos</td><td>Genera 25 categorías, 50 proveedores y 100 productos coherentes.</td><td>Revisé conteos, SKU únicos y acentos. Recargué la base con utf8mb4.</td></tr>
+            <tr><td>4</td><td>Acceso</td><td>Implementa login con PDO, password_hash, sesiones y dos roles.</td><td>Probé ambas cuentas, el cierre de sesión, el 403 y el bloqueo de intentos.</td></tr>
+            <tr><td>5</td><td>Panel</td><td>Crea tres indicadores, dos gráficas, filtro dinámico y cinco recientes.</td><td>Comparé los totales con la base y corregí las etiquetas de idioma.</td></tr>
+            <tr><td>6</td><td>Productos</td><td>Desarrolla búsqueda, filtros, orden, paginación, contador y CSV.</td><td>Probé apple, precio descendente, paginación y exportación con BOM.</td></tr>
+            <tr><td>7</td><td>Formulario</td><td>Crea el formulario de producto con validación y carga de imagen.</td><td>Probé alta, edición, SKU repetido e imagen inválida.</td></tr>
+            <tr><td>8</td><td>Catálogos</td><td>Desarrolla el CRUD de categorías y proveedores con filtros.</td><td>Probé conteos, filtros y bloqueo de eliminación por llave foránea.</td></tr>
+            <tr><td>9</td><td>Usuarios</td><td>Crea usuarios con roles y protección de la cuenta propia.</td><td>Probé alta, edición, eliminación y el 403 del rol Usuario.</td></tr>
+            <tr><td>10</td><td>Reportes</td><td>Escribe consultas con JOIN, GROUP BY, HAVING y funciones de agregación.</td><td>Ejecuté cada consulta y comparé los totales con el panel.</td></tr>
+            <tr><td>11</td><td>Diseño</td><td>Propón el diseño editorial, tres paletas y dos idiomas.</td><td>Probé las paletas y los idiomas. Corregí acentos y claves duplicadas.</td></tr>
+            <tr><td>12</td><td>Entrega</td><td>Redacta el About y prepara README, pruebas, PDF, ZIP y repositorio.</td><td>Ajusté la reflexión, los prefijos repetidos y la redacción en primera persona.</td></tr>
+        </tbody>
+    </table>
+    <div class="nota">La inteligencia artificial me ayudó a proponer, comparar y detectar errores, pero no sustituyó mi revisión. Cada cambio se probó en el servidor local antes de la entrega.</div>
+</section>
+
+<section class="captura">
+    <h2>3. Capturas de las funcionalidades</h2>
+    <img src="../capturas/01-acceso.png" alt="Pantalla de acceso">
+    <div class="pie"><strong>Acceso al panel.</strong> Inicio de sesión con usuario o correo, contraseña cifrada, cuentas de prueba, cambio de idioma y cambio de paleta.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/02-panel-general.png" alt="Panel general">
+    <div class="pie"><strong>Panel general.</strong> Tres indicadores, gráfica de barras por categoría, distribución por estado, cinco registros recientes y accesos directos.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/03-productos-lista.png" alt="Catálogo de productos">
+    <div class="pie"><strong>Catálogo de productos.</strong> Búsqueda, filtros de categoría, proveedor, condición y disponibilidad, orden, paginación de 10, 25 o 50, contador y acciones por fila.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/04-producto-detalle.png" alt="Detalle del producto">
+    <div class="pie"><strong>Detalle del producto.</strong> Imagen, precio, SKU, condición, existencias, garantía, categoría, departamento y datos del proveedor.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/05-producto-formulario.png" alt="Formulario de producto">
+    <div class="pie"><strong>Formulario de producto.</strong> Validación en el navegador y en el servidor, SKU único, categoría, proveedor, imagen y vista previa.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/06-categorias-lista.png" alt="Lista de categorías">
+    <div class="pie"><strong>Categorías.</strong> Búsqueda, filtro por departamento, orden, paginación, conteo de productos y bloqueo de eliminación cuando hay productos relacionados.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/07-categoria-formulario.png" alt="Formulario de categoría">
+    <div class="pie"><strong>Formulario de categoría.</strong> Nombre, descripción, departamento y estado activo, con validación en el servidor.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/08-proveedores-lista.png" alt="Lista de proveedores">
+    <div class="pie"><strong>Proveedores.</strong> Búsqueda por nombre, contacto o ciudad, filtro por tiempo de entrega, orden, paginación y datos de contacto.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/09-proveedor-formulario.png" alt="Formulario de proveedor">
+    <div class="pie"><strong>Formulario de proveedor.</strong> Datos de contacto, país, ciudad, sitio web, tiempo de entrega, calificación y estado.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/10-usuarios-lista.png" alt="Lista de usuarios">
+    <div class="pie"><strong>Usuarios.</strong> Módulo exclusivo del Administrador, con búsqueda, filtro por rol, estado, último acceso y protección de la cuenta propia.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/11-usuario-formulario.png" alt="Formulario de usuario">
+    <div class="pie"><strong>Formulario de usuario.</strong> Nombre, usuario, correo, rol, estado, contraseña cifrada y fotografía de perfil.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/12-reportes.png" alt="Reportes SQL">
+    <div class="pie"><strong>Reportes.</strong> Inventario por categoría con INNER JOIN, GROUP BY, HAVING y funciones de agregación, categorías y proveedores sin productos con LEFT JOIN, y JOIN de tres entidades. El SQL se muestra en pantalla.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/13-acerca.png" alt="Página Acerca de">
+    <div class="pie"><strong>Acerca de.</strong> Perfil académico, presentación, intereses, pasatiempos, aspiraciones, materia, conocimientos, importancia, reflexión personal, fotografía modificable, versión, identificador y declaraciones.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/14-panel-filtrado.png" alt="Panel filtrado">
+    <div class="pie"><strong>Filtro dinámico.</strong> Al seleccionar Laptops se actualizan los indicadores, las gráficas y los cinco registros recientes sin recargar la página.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/15-confirmar-eliminacion.png" alt="Confirmación de eliminación">
+    <div class="pie"><strong>Confirmación de eliminación.</strong> La modal muestra el nombre del registro y advierte que la acción no se puede deshacer. Solo el Administrador ve esta opción.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/16-acceso-restringido.png" alt="Acceso restringido">
+    <div class="pie"><strong>Permisos.</strong> El rol Usuario recibe un error 403 al intentar abrir la administración de usuarios. El permiso se valida en el servidor.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/17-idioma-ingles.png" alt="Interfaz en inglés">
+    <div class="pie"><strong>Idioma inglés.</strong> El panel, los módulos, los formularios y el pie cambian de idioma sin mostrar claves sin resolver.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/18-tema-negro.png" alt="Paleta Negro">
+    <div class="pie"><strong>Paleta Negro.</strong> Fondo oscuro, texto beige, esquinas rectas y sin sombras. La paleta se conserva al navegar.</div>
+</section>
+
+<section class="captura">
+    <img src="../capturas/19-tema-marfil.png" alt="Paleta Marfil">
+    <div class="pie"><strong>Paleta Marfil.</strong> Fondo claro, contraste alto y la misma estructura editorial. La paleta se conserva al navegar.</div>
+</section>
+
+<section class="seccion">
+    <h2>4. Pruebas y seguridad</h2>
+    <h3>Pruebas funcionales</h3>
+    <ol>
+        <li>Acceso con Administrador y Usuario, cierre de sesión y bloqueo tras cinco intentos fallidos.</li>
+        <li>Panel con tres indicadores, dos gráficas, filtro dinámico y cinco registros recientes.</li>
+        <li>Productos con búsqueda, filtros, orden, paginación, contador, detalle, alta, edición, eliminación y CSV.</li>
+        <li>Categorías y proveedores con búsqueda, filtro, orden, paginación, formulario y bloqueo de eliminación.</li>
+        <li>Usuarios con roles, contraseña cifrada, protección de la cuenta propia y del último administrador.</li>
+        <li>Reportes con INNER JOIN, LEFT JOIN, JOIN de tres entidades, GROUP BY, HAVING y funciones de agregación.</li>
+        <li>About con fotografía modificable, textos académicos, versión, identificador y declaraciones.</li>
+    </ol>
+    <h3>Pruebas de permisos</h3>
+    <ol>
+        <li>El rol Usuario no ve Usuarios ni botones de eliminación.</li>
+        <li>El rol Usuario recibe 403 al abrir usuarios por URL directa.</li>
+        <li>El rol Usuario puede consultar, registrar, modificar y exportar.</li>
+        <li>El Administrador puede eliminar y administrar cuentas, pero no borrar su propia cuenta.</li>
+    </ol>
+    <h3>Pruebas de seguridad</h3>
+    <ol>
+        <li>Sin sesión, las páginas privadas redirigen a login y la API responde 401.</li>
+        <li>Una eliminación sin token CSRF se rechaza.</li>
+        <li>La búsqueda con etiquetas script no ejecuta código y la cadena de inyección SQL no devuelve todos los registros.</li>
+        <li>La carga de un archivo de texto como imagen se rechaza por tipo no permitido.</li>
+        <li>Las contraseñas usan password_hash y password_verify; la sesión se regenera al entrar.</li>
+        <li>config.local.php y los registros están excluidos del repositorio.</li>
+    </ol>
+    <h3>Muestra del CSV exportado</h3>
+    <div class="codigo">SKU;Nombre;Categoría;Proveedor;Marca;Modelo;Precio;Existencias;Estado;Garantía;Fecha de alta
+PET-LAP-002;MacBook Pro 14 pulgadas M3 Pro;Laptops;Tecnología Occidente;Apple;MBP14M3P;42999.00;6;Nuevo;12;04/07/2026
+PET-LAP-001;MacBook Air 13 pulgadas M3;Laptops;Distribuidora Altos del Norte;Apple;MBA13M3;24999.00;12;Nuevo;12;02/07/2026
+PET-IAP-001;iPhone 15 Pro 256 GB;Teléfonos Apple;Enlace Tecnologico Nacional;Apple;A3102;22999.00;15;Nuevo;12;10/07/2026</div>
+    <h3>Resultados finales</h3>
+    <p>Los conteos finales son 25 categorías, 50 proveedores, 100 productos y 2 usuarios. Todos los archivos PHP pasan la revisión de sintaxis. Las pruebas funcionales, de permisos, de seguridad, de idioma y de paletas se aprobaron. Los registros temporales se eliminaron después de las pruebas.</p>
+</section>
+
+<section class="seccion">
+    <h2>5. Cierre</h2>
+    <p>Petabyte quedó como una tienda de tecnología funcional y defendible. El proyecto integra el modelo relacional, la programación del servidor, la interfaz, la seguridad y la documentación. La inteligencia artificial fue una herramienta de apoyo, pero las decisiones, las pruebas y las correcciones finales fueron mi responsabilidad.</p>
+    <div class="declaracion">
+        <p><strong>Declaración en español.</strong> Los datos tienen valor cuando se transforman en información útil. Este sistema fue desarrollado mediante inteligencia artificial generativa, bajo mi dirección, revisión y validación.</p>
+        <p><strong>Declaración en inglés.</strong> Data becomes valuable when transformed into useful information. This system was developed using generative artificial intelligence, under my direction, review and validation.</p>
+    </div>
+    <div class="firma">
+        José Luis Vidrio Lizaola<br>
+        CRUD2-2026B-JLVL-2005<br>
+        2026
+    </div>
+</section>
+
+</body>
+</html>

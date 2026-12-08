@@ -1,0 +1,345 @@
+﻿[
+    {
+        "titulo":  "Apple MacBook Pro 14 Inch Space Grey",
+        "categoria":  "laptops",
+        "archivo":  "apple-macbook-pro-14-inch-space-grey.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+        "bytes":  5870
+    },
+    {
+        "titulo":  "Asus Zenbook Pro Dual Screen Laptop",
+        "categoria":  "laptops",
+        "archivo":  "asus-zenbook-pro-dual-screen-laptop.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp",
+        "bytes":  10006
+    },
+    {
+        "titulo":  "Huawei Matebook X Pro",
+        "categoria":  "laptops",
+        "archivo":  "huawei-matebook-x-pro.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp",
+        "bytes":  5568
+    },
+    {
+        "titulo":  "Lenovo Yoga 920",
+        "categoria":  "laptops",
+        "archivo":  "lenovo-yoga-920.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp",
+        "bytes":  7792
+    },
+    {
+        "titulo":  "New DELL XPS 13 9300 Laptop",
+        "categoria":  "laptops",
+        "archivo":  "new-dell-xps-13-9300-laptop.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
+        "bytes":  8918
+    },
+    {
+        "titulo":  "iPhone 5s",
+        "categoria":  "smartphones",
+        "archivo":  "iphone-5s.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp",
+        "bytes":  2058
+    },
+    {
+        "titulo":  "iPhone 6",
+        "categoria":  "smartphones",
+        "archivo":  "iphone-6.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp",
+        "bytes":  2612
+    },
+    {
+        "titulo":  "iPhone 13 Pro",
+        "categoria":  "smartphones",
+        "archivo":  "iphone-13-pro.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+        "bytes":  4552
+    },
+    {
+        "titulo":  "iPhone X",
+        "categoria":  "smartphones",
+        "archivo":  "iphone-x.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp",
+        "bytes":  3218
+    },
+    {
+        "titulo":  "Oppo A57",
+        "categoria":  "smartphones",
+        "archivo":  "oppo-a57.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+        "bytes":  2842
+    },
+    {
+        "titulo":  "Oppo F19 Pro Plus",
+        "categoria":  "smartphones",
+        "archivo":  "oppo-f19-pro-plus.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp",
+        "bytes":  3316
+    },
+    {
+        "titulo":  "Oppo K1",
+        "categoria":  "smartphones",
+        "archivo":  "oppo-k1.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp",
+        "bytes":  5084
+    },
+    {
+        "titulo":  "Realme C35",
+        "categoria":  "smartphones",
+        "archivo":  "realme-c35.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+        "bytes":  3272
+    },
+    {
+        "titulo":  "Realme X",
+        "categoria":  "smartphones",
+        "archivo":  "realme-x.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp",
+        "bytes":  4732
+    },
+    {
+        "titulo":  "Realme XT",
+        "categoria":  "smartphones",
+        "archivo":  "realme-xt.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/thumbnail.webp",
+        "bytes":  6272
+    },
+    {
+        "titulo":  "Samsung Galaxy S7",
+        "categoria":  "smartphones",
+        "archivo":  "samsung-galaxy-s7.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
+        "bytes":  4556
+    },
+    {
+        "titulo":  "Samsung Galaxy S8",
+        "categoria":  "smartphones",
+        "archivo":  "samsung-galaxy-s8.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp",
+        "bytes":  2544
+    },
+    {
+        "titulo":  "Samsung Galaxy S10",
+        "categoria":  "smartphones",
+        "archivo":  "samsung-galaxy-s10.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp",
+        "bytes":  2560
+    },
+    {
+        "titulo":  "Vivo S1",
+        "categoria":  "smartphones",
+        "archivo":  "vivo-s1.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
+        "bytes":  4446
+    },
+    {
+        "titulo":  "Vivo V9",
+        "categoria":  "smartphones",
+        "archivo":  "vivo-v9.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp",
+        "bytes":  3470
+    },
+    {
+        "titulo":  "Vivo X21",
+        "categoria":  "smartphones",
+        "archivo":  "vivo-x21.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/thumbnail.webp",
+        "bytes":  3656
+    },
+    {
+        "titulo":  "iPad Mini 2021 Starlight",
+        "categoria":  "tablets",
+        "archivo":  "ipad-mini-2021-starlight.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+        "bytes":  8944
+    },
+    {
+        "titulo":  "Samsung Galaxy Tab S8 Plus Grey",
+        "categoria":  "tablets",
+        "archivo":  "samsung-galaxy-tab-s8-plus-grey.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp",
+        "bytes":  5126
+    },
+    {
+        "titulo":  "Samsung Galaxy Tab White",
+        "categoria":  "tablets",
+        "archivo":  "samsung-galaxy-tab-white.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp",
+        "bytes":  10140
+    },
+    {
+        "titulo":  "Amazon Echo Plus",
+        "categoria":  "mobile-accessories",
+        "archivo":  "amazon-echo-plus.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
+        "bytes":  11410
+    },
+    {
+        "titulo":  "Apple Airpods",
+        "categoria":  "mobile-accessories",
+        "archivo":  "apple-airpods.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp",
+        "bytes":  7074
+    },
+    {
+        "titulo":  "Apple AirPods Max Silver",
+        "categoria":  "mobile-accessories",
+        "archivo":  "apple-airpods-max-silver.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+        "bytes":  11962
+    },
+    {
+        "titulo":  "Apple Airpower Wireless Charger",
+        "categoria":  "mobile-accessories",
+        "archivo":  "apple-airpower-wireless-charger.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp",
+        "bytes":  5426
+    },
+    {
+        "titulo":  "Apple HomePod Mini Cosmic Grey",
+        "categoria":  "mobile-accessories",
+        "archivo":  "apple-homepod-mini-cosmic-grey.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+        "bytes":  11244
+    },
+    {
+        "titulo":  "Apple iPhone Charger",
+        "categoria":  "mobile-accessories",
+        "archivo":  "apple-iphone-charger.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp",
+        "bytes":  7458
+    },
+    {
+        "titulo":  "Apple MagSafe Battery Pack",
+        "categoria":  "mobile-accessories",
+        "archivo":  "apple-magsafe-battery-pack.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp",
+        "bytes":  4964
+    },
+    {
+        "titulo":  "Apple Watch Series 4 Gold",
+        "categoria":  "mobile-accessories",
+        "archivo":  "apple-watch-series-4-gold.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+        "bytes":  9774
+    },
+    {
+        "titulo":  "Beats Flex Wireless Earphones",
+        "categoria":  "mobile-accessories",
+        "archivo":  "beats-flex-wireless-earphones.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+        "bytes":  9522
+    },
+    {
+        "titulo":  "iPhone 12 Silicone Case with MagSafe Plum",
+        "categoria":  "mobile-accessories",
+        "archivo":  "iphone-12-silicone-case-with-magsafe-plum.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/thumbnail.webp",
+        "bytes":  4730
+    },
+    {
+        "titulo":  "Monopod",
+        "categoria":  "mobile-accessories",
+        "archivo":  "monopod.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp",
+        "bytes":  7952
+    },
+    {
+        "titulo":  "Selfie Lamp with iPhone",
+        "categoria":  "mobile-accessories",
+        "archivo":  "selfie-lamp-with-iphone.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp",
+        "bytes":  7264
+    },
+    {
+        "titulo":  "Selfie Stick Monopod",
+        "categoria":  "mobile-accessories",
+        "archivo":  "selfie-stick-monopod.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp",
+        "bytes":  6980
+    },
+    {
+        "titulo":  "TV Studio Camera Pedestal",
+        "categoria":  "mobile-accessories",
+        "archivo":  "tv-studio-camera-pedestal.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp",
+        "bytes":  12956
+    },
+    {
+        "titulo":  "Brown Leather Belt Watch",
+        "categoria":  "mens-watches",
+        "archivo":  "brown-leather-belt-watch.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp",
+        "bytes":  11122
+    },
+    {
+        "titulo":  "Longines Master Collection",
+        "categoria":  "mens-watches",
+        "archivo":  "longines-master-collection.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp",
+        "bytes":  9720
+    },
+    {
+        "titulo":  "Rolex Cellini Date Black Dial",
+        "categoria":  "mens-watches",
+        "archivo":  "rolex-cellini-date-black-dial.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
+        "bytes":  11386
+    },
+    {
+        "titulo":  "Rolex Cellini Moonphase",
+        "categoria":  "mens-watches",
+        "archivo":  "rolex-cellini-moonphase.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp",
+        "bytes":  11282
+    },
+    {
+        "titulo":  "Rolex Datejust",
+        "categoria":  "mens-watches",
+        "archivo":  "rolex-datejust.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/thumbnail.webp",
+        "bytes":  10202
+    },
+    {
+        "titulo":  "Rolex Submariner Watch",
+        "categoria":  "mens-watches",
+        "archivo":  "rolex-submariner-watch.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp",
+        "bytes":  9868
+    },
+    {
+        "titulo":  "IWC Ingenieur Automatic Steel",
+        "categoria":  "womens-watches",
+        "archivo":  "iwc-ingenieur-automatic-steel.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/thumbnail.webp",
+        "bytes":  8554
+    },
+    {
+        "titulo":  "Rolex Cellini Moonphase",
+        "categoria":  "womens-watches",
+        "archivo":  "rolex-cellini-moonphase.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/thumbnail.webp",
+        "bytes":  11282
+    },
+    {
+        "titulo":  "Rolex Datejust Women",
+        "categoria":  "womens-watches",
+        "archivo":  "rolex-datejust-women.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp",
+        "bytes":  10202
+    },
+    {
+        "titulo":  "Watch Gold for Women",
+        "categoria":  "womens-watches",
+        "archivo":  "watch-gold-for-women.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/thumbnail.webp",
+        "bytes":  9772
+    },
+    {
+        "titulo":  "Women\u0027s Wrist Watch",
+        "categoria":  "womens-watches",
+        "archivo":  "women-s-wrist-watch.webp",
+        "origen":  "https://cdn.dummyjson.com/product-images/womens-watches/women\u0027s-wrist-watch/thumbnail.webp",
+        "bytes":  8916
+    }
+]
